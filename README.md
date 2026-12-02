@@ -1,5 +1,5 @@
 
-## Hi, I'm Parniya Sarparastpour 👋
+## Hi, I'm Parnia Sarparastpour 👋
 
 **Computer Engineering student** at Islamic Azad University,
 Science and Research Branch (Tehran) · GPA **19.10 / 20**
