@@ -59,8 +59,12 @@ explainability, and model generalization.
 - Feature analysis, robustness testing, and
   generalization experiments.
 
-[View repository, methodology, and experimental results](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection)
+**Project resources:**
 
+- [Source code, methodology, and experimental results](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection)
+- [Research documentation — Google Drive](https://drive.google.com/drive/folders/1FtRLVwI-84XurBJV0zcrs2DnmJt6amHr)
+- [Research release — v1.0.0](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection/releases/tag/v1.0.0)
+  
 ## 📊 Selected projects
 
 | Project | What I did |
