@@ -6,7 +6,7 @@ Islamic Azad University, Science and Research Branch, Tehran, Iran · GPA: **19.
 
 I am a final-year Computer Engineering student interested in how machine learning models behave beyond their training environments. My work spans biometric verification, network intrusion detection, large-scale Persian text classification, and applied data mining. I focus on experimental design, generalization, reproducibility, and the engineering of data-driven systems. I am preparing for MSc study in Artificial Intelligence, Data Science, or Computer Engineering.
 
-[Academic portfolio & CV](https://drive.google.com/drive/folders/1LX0PWTrMJ5FsjW2mL8bkjoaHPMiyiiY6) · [Email](mailto:parniya.sarparastpour@gmail.com)
+[Linkedin](https://www.linkedin.com/in/parnia-sarparastpour/) · [Academic portfolio & CV](https://drive.google.com/drive/folders/1LX0PWTrMJ5FsjW2mL8bkjoaHPMiyiiY6) · [Email](mailto:parniya.sarparastpour@gmail.com)
 
 ## Selected research and machine learning projects
 
